@@ -3,10 +3,10 @@ plugins {
 }
 
 android {
-    namespace 'git.mojo.nggl4es'
+    namespace 'git.mojo.ngg4es'
     compileSdk 34
     defaultConfig {
-        applicationId "git.mojo.nggl4es"
+        applicationId "git.mojo.ngg4es"
         minSdk 24
         targetSdk 34
         versionCode 2
